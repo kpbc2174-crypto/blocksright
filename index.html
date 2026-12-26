@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blocks Right Studio</title>
+<meta name="description" content="Blocks Right Studio — a small studio making functional add-ons for Minecraft Bedrock. We get the blocks right.">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #14161a;
+    --panel: #1d2026;
+    --text: #e8e6e1;
+    --muted: #a7a49c;
+    --accent: #d9a441;
+    --border: #2e323b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 42rem;
+    margin: 0 auto;
+    padding: 4rem 1.25rem 3rem;
+  }
+  .mark {
+    font-size: 2rem;
+    line-height: 1;
+    margin-bottom: 1.5rem;
+  }
+  h1 {
+    font-size: 2.4rem;
+    line-height: 1.15;
+    margin: 0 0 0.5rem;
+    letter-spacing: 0.01em;
+  }
+  .tagline {
+    font-size: 1.25rem;
+    color: var(--accent);
+    margin: 0 0 2rem;
+    font-weight: 600;
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .card p { margin: 0 0 1rem; }
+  .card p:last-child { margin-bottom: 0; }
+  .status {
+    color: var(--muted);
+    font-size: 1.05rem;
+  }
+  footer {
+    color: var(--muted);
+    font-size: 0.9rem;
+    border-top: 1px solid var(--border);
+    padding-top: 1.25rem;
+    margin-top: 2.5rem;
+  }
+  @media (max-width: 480px) {
+    main { padding-top: 2.5rem; }
+    h1 { font-size: 1.9rem; }
+    .tagline { font-size: 1.1rem; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true">🧱</div>
+  <h1>Blocks Right Studio</h1>
+  <p class="tagline">We get the blocks right.</p>
+
+  <div class="card">
+    <p>A small studio making functional add-ons for Minecraft Bedrock — furniture that works, builders that build, companions, and gear that earns its keep. Everything vanilla-fit, and everything built whole.</p>
+    <p class="status">Our mods are in testing right now. When they're ready, they'll be posted here.</p>
+  </div>
+
+  <footer>Blocks Right Studio</footer>
+</main>
+</body>
+</html>
